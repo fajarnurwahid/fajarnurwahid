@@ -1,132 +1,59 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" width="100%" alt="Fajar Nur Wahid, full-stack web developer. Web apps from UI to deployment.">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Fajar+Nur+Wahid+%F0%9F%91%8B;Frontend+Developer+%7C+5%2B+Years+Experience;Based+in+Lampung%2C+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;Building+modern+web+experiences;Leveling+up+into+a+Software+Engineer+%F0%9F%9A%80" alt="Typing SVG" />
+<h3 align="center">
+  <a href="https://fajarnurwahid.com">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/fajar-nur-wahid-21ab911ba/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://fallenbox.com">Fallenbox</a>
+</h3>
 
-<p>
-  <a href="https://fajarnurwahid.com"><img src="https://img.shields.io/badge/Portfolio-fajarnurwahid.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://fallenbox.com"><img src="https://img.shields.io/badge/Studio-Fallenbox-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=fajarnurwahid&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS" />
-</p>
+## Hi, I'm Fajar 👋
 
-<p>
-  <a href="https://www.linkedin.com/in/fajar-nur-wahid-21ab911ba/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/fajar_std_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.fiverr.com/s/RVryG4L"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=flat-square&logo=fiverr&logoColor=white" /></a>
-  <a href="https://www.upwork.com/freelancers/~01c0847b2574376df1?mp_source=share"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=flat-square&logo=upwork&logoColor=white" /></a>
-</p>
+I'm a full-stack web developer from Indonesia, strongest on the frontend. I spent **five years at Rightbiz** taking business web apps, customer-facing products and booking flows from requirement to production. Now I design, build and host **my own products** through [Fallenbox](https://fallenbox.com).
 
-</div>
+I use AI tools to move faster, then review the code by hand, test the edge cases and take responsibility for what ships.
 
----
+## Things I've built
 
-## 👨‍💻 About Me
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://orce.fallenbox.com"><img src="./assets/orce.webp" width="100%" alt="Orce homepage"></a>
+      <h3><a href="https://orce.fallenbox.com">Orce</a></h3>
+      <p>A self-hosted AI workspace where a team of bots plans, changes and checks engineering work. You approve the important steps and can undo changes.</p>
+      <p><strong>In active development</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://share.fallenbox.com"><img src="./assets/share.webp" width="100%" alt="Fallenbox Share homepage"></a>
+      <h3><a href="https://share.fallenbox.com">Fallenbox Share</a></h3>
+      <p>Send text, images and files between devices with a QR scan or a six-digit code. No account, encrypted on the device, deleted automatically.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://wedoplan.fallenbox.com"><img src="./assets/wedoplan.webp" width="100%" alt="WeDoPlan homepage"></a>
+      <h3><a href="https://wedoplan.fallenbox.com">WeDoPlan</a></h3>
+      <p>Wedding planning for couples and planners: guest lists, QR RSVPs and check-ins, seating, budget and vendors.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://garasirentalmobilsorong.com"><img src="./assets/garasi-rental-sorong.webp" width="100%" alt="Garasi Rental Mobil Sorong homepage"></a>
+      <h3><a href="https://garasirentalmobilsorong.com">Garasi Rental Mobil Sorong</a></h3>
+      <p>A car rental website for a business in Sorong, with a CMS for its content and booking over WhatsApp.</p>
+    </td>
+  </tr>
+</table>
 
-```ts
-const fajar = {
-  name: "Fajar Nur Wahid",
-  role: "Frontend Web Developer",
-  experience: "5+ years",
-  location: "Lampung, Indonesia 🇮🇩",
-  languages: ["English", "Indonesian"],
-  stack: ["HTML", "CSS", "JavaScript", "TypeScript", "Tailwind", "React", "Next.js"],
-  learning: "Software Engineering (backend, architecture, system design)",
-  hobbies: ["Gaming 🎮", "Coffee ☕"],
-  openTo: ["Freelance projects", "Collaborations", "Long-term clients"],
-};
-```
+## What I build with
 
-- 🌐 Building websites and web applications with **[Fallenbox](https://fallenbox.com)**
-- 🎨 Obsessed with pixel-perfect, responsive, accessible UI
-- 🧠 Currently leveling up from frontend to **full software engineer**
-- 🎮 Gamer by night, ☕ coffee-powered coder by day
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, Astro. Backend: Node.js, Express, REST APIs, Socket.IO, WebSockets, Git.">
+</picture>
 
----
+## Let's work together
 
-## 🛠️ Tech Stack
+I'm open to **full-time and freelance work, including remote**. I fit best with product-focused teams that value shipping speed, clear UI ownership and honesty about technical limits.
 
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-</div>
-
----
-
-## 🎯 Currently Leveling Up
-
-```
-[██████████] Frontend (HTML, CSS, JS, React, Next.js)
-[███████░░░] TypeScript
-[█████░░░░░] Backend & Databases
-[████░░░░░░] Software Architecture & System Design
-```
-
----
-
-## 📌 Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**dashboard-tailwindcss**](https://github.com/fajarnurwahid/dashboard-tailwindcss) ⭐ 74 | A clean admin dashboard template, loved by the community | HTML, Tailwind |
-| [**lms-dashboard-react**](https://github.com/fajarnurwahid/lms-dashboard-react) | Learning management system dashboard | React, TypeScript |
-| [**chat-react**](https://github.com/fajarnurwahid/chat-react) | Real-time style chat interface | React, TypeScript |
-| [**task-management**](https://github.com/fajarnurwahid/task-management) | Task and project tracking app | TypeScript |
-| [**payment**](https://github.com/fajarnurwahid/payment) | Payment UI flow | CSS |
-| [**portfolio-website**](https://github.com/fajarnurwahid/portfolio-website) | My personal portfolio | CSS |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=fajarnurwahid&theme=tokyonight&hide_border=true" />
-
-<br>
-
-<img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
-<img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
-
-<img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-<img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
-
-</div>
-
----
-
-## 🤝 Work With Me
-
-With 5+ years of experience, I build landing pages, business websites, dashboards, and full web apps. Got a project in mind? Let's talk.
-
-<div align="center">
-
-[![Fiverr](https://img.shields.io/badge/Hire_me_on-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/s/RVryG4L)
-[![Upwork](https://img.shields.io/badge/Hire_me_on-Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c0847b2574376df1?mp_source=share)
-[![Fallenbox](https://img.shields.io/badge/Studio-Fallenbox-0ea5e9?style=for-the-badge)](https://fallenbox.com)
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fajar-nur-wahid-21ab911ba/)
-[![Instagram](https://img.shields.io/badge/Follow_on-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fajar_std_/)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=120&section=footer" width="100%" />
-
-*"Make it work, make it right, make it fast, then make it beautiful."* ✨
-
-☕ + 🎮 + `</>` = me
-
-</div>
+**[Message me on LinkedIn](https://www.linkedin.com/in/fajar-nur-wahid-21ab911ba/)** or **[see my portfolio](https://fajarnurwahid.com)**.
